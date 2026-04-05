@@ -1,0 +1,10 @@
+{
+  "marketplaces": [
+    {
+      "source": "coreyhaines31/marketingskills",
+      "url": "https://github.com/coreyhaines31/marketingskills",
+      "manifest": "https://raw.githubusercontent.com/coreyhaines31/marketingskills/main/.claude-plugin/marketplace.json",
+      "added_at": "2026-04-05T00:00:00Z"
+    }
+  ]
+}
